@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Poste - Services Financiers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="top-bar">
+    <div class="container topbar-inner">
+      <div class="top-links">
+        <a href="#" data-translate="link_ria">En savoir plus sur Ria</a>
+        <a href="#" data-translate="link_wu">En savoir plus sur Western Union</a>
+        <a href="#" data-translate="link_mg">En savoir plus sur MoneyGram</a>
+      </div>
+
+      <!-- Menu hamburger + traductions -->
+      <div class="hamburger-wrap">
+        <button id="hamburger-btn" class="hamburger-btn" aria-expanded="false">☰</button>
+        <div id="hamburger-panel" class="lang-menu" aria-hidden="true">
+          <div class="lang-menu-title">Langue / Traduction</div>
+          <div class="lang-menu-buttons">
+            <button class="lang-btn" data-lang="fr">FR</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="de">DE</button>
+            <button class="lang-btn" data-lang="it">IT</button>
+            <button class="lang-btn" data-lang="es">ES</button>
+            <button class="lang-btn" data-lang="pt">PT</button>
+            <button class="lang-btn" data-lang="gb">GB</button>
+          </div>
+          <div class="panel-links" style="margin-top:10px;">
+            <a href="#" id="prefs-link">Préférences</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER : logos -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <img src="la-poste-logo.png" alt="La Poste Logo" class="logo" id="logo-poste" onerror="this.style.display='none'">
+      <img src="wu-logo.png" alt="Western Union Logo" class="logo" id="logo-wu" onerror="this.style.display='none'">
+      <img src="ria-logo.png" alt="Ria Logo" class="logo" id="logo-ria" onerror="this.style.display='none'">
+      <img src="moneygram-logo.png" alt="Moneygram Logo" class="logo" id="logo-moneygram" onerror="this.style.display='none'">
+    </div>
+  </header>
+
+  <!-- NAV -->
+  <nav class="main-nav">
+    <div class="container">
+      <ul>
+        <li><a href="#accueil" class="nav-link active" data-translate="nav_home">ACCUEIL</a></li>
+        <li><a href="#attestation" class="nav-link" data-translate="nav_attestation">ATTESTATION EN LIGNE <span class="new-badge">NEW!</span></a></li>
+        <li><a href="#ria" class="nav-link" data-translate="nav_ria">RIA</a></li>
+        <li><a href="#moneygram" class="nav-link" data-translate="nav_moneygram">TRANSFERT MONEYGRAM</a></li>
+        <li><a href="#wu" class="nav-link" data-translate="nav_wu">TRANSFERT WESTERN UNION</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ACCUEIL -->
+    <div id="page-accueil" class="page-content active">
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide active">
+            <img src="slider-image-1.png" alt="Ria money transfer office" onerror="this.style.display='none'">
+            <div class="slide-caption">
+              <p data-translate="slide_p_1">Valorisez votre capital</p>
+              <h3 data-translate="slide_h_1">Découvrez Optimys PEL.</h3>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="a.png" alt="slide" onerror="this.style.display='none'">
+            <div class="slide-caption">
+              <p data-translate="slide_p_2">Transférez avec nous</p>
+              <h3 data-translate="slide_h_2">Simple, rapide et sécurisé.</h3>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="b.png" alt="slide" onerror="this.style.display='none'">
+            <div class="slide-caption">
+              <p data-translate="slide_p_3">Services internationaux</p>
+              <h3 data-translate="slide_h_3">Envoyez de l'argent dans le monde entier.</h3>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="c.jpg" alt="slide" onerror="this.style.display='none'">
+            <div class="slide-caption">
+              <p data-translate="slide_p_4">Partenaires de confiance</p>
+              <h3 data-translate="slide_h_4">Western Union, MoneyGram et Ria.</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider-controls">
+          <button id="prev-btn" class="slider-arrow">&lt;</button>
+          <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button id="next-btn" class="slider-arrow">&gt;</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATTESTATION -->
+    <div id="page-attestation" class="page-content" style="display:none;">
+      <div class="content-box">
+        <div class="breadcrumbs"><span data-translate="crumb_portail">Portail</span> &gt; <span data-translate="crumb_attestation">Attestation en ligne</span></div>
+        <h2 data-translate="attestation_title">ATTESTATION EN LIGNE</h2>
+        <p class="sub-heading" data-translate="attestation_sub">Simple comme un Transfert, pour vos transferts d'argent nationaux et internationaux.</p>
+        <p data-translate="attestation_desc">La vérification en ligne d'un Transfert Ria, Moneygram ou d'un Transfert Western union vous permet de télécharger une attestation de paiement dans le cas d'une vente ou d'un achat.</p>
+
+        <div class="attestation-options">
+          <div class="attestation-card">
+            <h3>Transfert Ria</h3>
+            <img src="ria-logo.png" alt="Ria Logo" onerror="this.style.display='none'">
+            <button class="btn attestation-btn" data-service="Ria">attester un Transfert Ria</button>
+          </div>
+          <div class="attestation-card">
+            <h3>Transfert Western Union</h3>
+            <img src="wu-logo.png" alt="WU" onerror="this.style.display='none'">
+            <button class="btn attestation-btn" data-service="Western Union">attester un Transfert Western union</button>
+          </div>
+          <div class="attestation-card">
+            <h3>Transfert MoneyGram</h3>
+            <img src="moneygram-logo.png" alt="MoneyGram" onerror="this.style.display='none'">
+            <button class="btn attestation-btn" data-service="MoneyGram">attester un Transfert MoneyGram</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIA -->
+    <div id="page-ria" class="page-content" style="display:none;">
+      <div class="content-box transfer-page">
+        <h2><img src="ria-logo.png" class="transfer-logo" alt="Ria" onerror="this.style.display='none'"> <span data-translate="ria_title">Transfert d'argent Ria</span></h2>
+        <div class="transfer-container">
+          <div class="transfer-form-section">
+            <div class="info-box" data-translate="ria_info">Les informations entrées ne sont traitées que par le serveur de Ria...</div>
+            <h3 class="form-title" data-translate="verify_title">Vérification Transfert Ria</h3>
+            <form class="transfer-form-new" id="ria-form" novalidate>
+              <div class="form-group-new"><label for="ria-sender-name" data-translate="label_sender">Nom & Prénom Expéditeur <span class="required">*</span></label><input type="text" id="ria-sender-name" required></div>
+              <div class="form-group-new"><label for="ria-sender-country" data-translate="label_country">Pays Expéditeur <span class="required">*</span></label><input type="text" id="ria-sender-country" required></div>
+              <div class="form-group-new"><label for="ria-receiver-name" data-translate="label_receiver">Nom & Prénom Bénéficiaire <span class="required">*</span></label><input type="text" id="ria-receiver-name" required></div>
+              <div class="form-group-new"><label for="ria-email" data-translate="label_email">Votre Adresse Electronique <span class="required">*</span></label><input type="email" id="ria-email" required></div>
+              <div class="form-group-new"><label for="ria-phone" data-translate="label_phone">Numéro de Téléphone <span class="required">*</span></label><input type="tel" id="ria-phone" required></div>
+
+              <div class="form-group-new mtcn-row">
+                <label for="ria-mtcn">PIN (11 chiffres) <span class="required">*</span></label>
+                <div class="mtcn-controls">
+                  <input type="text" id="ria-mtcn" class="mtcn-input" inputmode="numeric" pattern="\d{11}" maxlength="11" required placeholder="ex: 01234567890">
+                  <span class="montant-text">| <span data-translate="label_amount">Montant</span> :</span>
+                  <input type="number" id="ria-amount" class="amount-input" required>
+                  <select class="currency-select" id="ria-currency"><option>EUR</option><option>USD</option><option>CHF</option></select>
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <button type="reset" class="btn btn-cancel" data-translate="btn_cancel">Annuler</button>
+                <button type="submit" class="btn btn-validate" data-translate="btn_validate">Valider</button>
+              </div>
+            </form>
+          </div>
+          <div class="transfer-image-section"><img src="form-image.png" alt="Customer service" onerror="this.style.display='none'"></div>
+        </div>
+
+        <div class="transfer-success" id="ria-success" style="display:none;">
+          <h3 data-translate="success_title">Transfert réussi !</h3>
+          <p><span data-translate="success_text">Votre transfert d'argent a été initié.</span> <span data-translate="label_receiver"></span> <span class="summary-receiver-name"></span></p>
+          <p><strong data-translate="tx_label">Numéro de transaction :</strong> <span class="transaction-id"></span></p>
+          <div style="margin-top:18px;">
+            <button class="btn download-att-btn" data-service="Ria">Télécharger votre attestation</button>
+            <button class="btn view-att-btn" data-service="Ria">Voir votre attestation</button>
+          </div>
+          <button class="btn new-transfer-btn" style="margin-top:12px;" data-translate="btn_new">Effectuer un autre transfert</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- MONEYGRAM -->
+    <div id="page-moneygram" class="page-content" style="display:none;">
+      <div class="content-box transfer-page">
+        <h2><img src="moneygram-logo.png" class="transfer-logo" alt="MoneyGram" onerror="this.style.display='none'"> Transfert d'argent MoneyGram</h2>
+        <div class="transfer-container">
+          <div class="transfer-form-section">
+            <div class="info-box">Les informations entrées ne sont traitées que par le serveur de MoneyGram...</div>
+            <h3 class="form-title">Vérification Transfert MoneyGram</h3>
+            <form class="transfer-form-new" id="moneygram-form" novalidate>
+              <div class="form-group-new"><label for="mg-sender-name">Nom & Prénom Expéditeur <span class="required">*</span></label><input type="text" id="mg-sender-name" required></div>
+              <div class="form-group-new"><label for="mg-sender-country">Pays Expéditeur <span class="required">*</span></label><input type="text" id="mg-sender-country" required></div>
+              <div class="form-group-new"><label for="mg-receiver-name">Nom & Prénom Bénéficiaire <span class="required">*</span></label><input type="text" id="mg-receiver-name" required></div>
+              <div class="form-group-new"><label for="mg-email">Votre Adresse Electronique <span class="required">*</span></label><input type="email" id="mg-email" required></div>
+              <div class="form-group-new"><label for="mg-phone">Numéro de Téléphone <span class="required">*</span></label><input type="tel" id="mg-phone" required></div>
+
+              <div class="form-group-new mtcn-row">
+                <label for="mg-mtcn">Référence (8 chiffres) <span class="required">*</span></label>
+                <div class="mtcn-controls">
+                  <input type="text" id="mg-mtcn" class="mtcn-input" inputmode="numeric" pattern="\d{8}" maxlength="8" required placeholder="ex: 12345678">
+                  <span class="montant-text">| Montant :</span>
+                  <input type="number" id="mg-amount" class="amount-input" required>
+                  <select class="currency-select" id="mg-currency"><option>EUR</option><option>USD</option><option>CHF</option></select>
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <button type="reset" class="btn btn-cancel">Annuler</button>
+                <button type="submit" class="btn btn-validate">Valider</button>
+              </div>
+            </form>
+          </div>
+          <div class="transfer-image-section"><img src="form-image.png" alt="Customer service" onerror="this.style.display='none'"></div>
+        </div>
+
+        <div class="transfer-success" id="moneygram-success" style="display:none;">
+          <h3>Transfert réussi !</h3>
+          <p>Votre transfert d'argent vers <span class="summary-receiver-name"></span> a été initié.</p>
+          <p><strong>Numéro de transaction :</strong> <span class="transaction-id"></span></p>
+          <div style="margin-top:18px;">
+            <button class="btn download-att-btn" data-service="MoneyGram">Télécharger votre attestation</button>
+            <button class="btn view-att-btn" data-service="MoneyGram">Voir votre attestation</button>
+          </div>
+          <button class="btn new-transfer-btn" style="margin-top:12px;">Effectuer un autre transfert</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- WESTERN UNION -->
+    <div id="page-wu" class="page-content" style="display:none;">
+      <div class="content-box transfer-page">
+        <h2><img src="wu-logo.png" class="transfer-logo" alt="Western Union" onerror="this.style.display='none'"> Transfert d'argent Western Union</h2>
+        <div class="transfer-container">
+          <div class="transfer-form-section">
+            <div class="info-box">Les informations entrées ne sont traitées que par le serveur de Western Union...</div>
+            <h3 class="form-title">Vérification Transfert Western Union</h3>
+            <form class="transfer-form-new" id="wu-form" novalidate>
+              <div class="form-group-new"><label for="wu-sender-name">Nom & Prénom Expéditeur <span class="required">*</span></label><input type="text" id="wu-sender-name" required></div>
+              <div class="form-group-new"><label for="wu-sender-country">Pays Expéditeur <span class="required">*</span></label><input type="text" id="wu-sender-country" required></div>
+              <div class="form-group-new"><label for="wu-receiver-name">Nom & Prénom Bénéficiaire <span class="required">*</span></label><input type="text" id="wu-receiver-name" required></div>
+              <div class="form-group-new"><label for="wu-email">Votre Adresse Electronique <span class="required">*</span></label><input type="email" id="wu-email" required></div>
+              <div class="form-group-new"><label for="wu-phone">Numéro de Téléphone <span class="required">*</span></label><input type="tel" id="wu-phone" required></div>
+
+              <div class="form-group-new mtcn-row">
+                <label for="wu-mtcn">MTCN (10 chiffres) <span class="required">*</span></label>
+                <div class="mtcn-controls">
+                  <input type="text" id="wu-mtcn" class="mtcn-input" inputmode="numeric" pattern="\d{10}" maxlength="10" required placeholder="ex: 0123456789">
+                  <span class="montant-text">| Montant :</span>
+                  <input type="number" id="wu-amount" class="amount-input" required>
+                  <select class="currency-select" id="wu-currency"><option>EUR</option><option>USD</option><option>CHF</option></select>
+                </div>
+              </div>
+
+              <div class="form-buttons">
+                <button type="reset" class="btn btn-cancel">Annuler</button>
+                <button type="submit" class="btn btn-validate">Valider</button>
+              </div>
+            </form>
+          </div>
+          <div class="transfer-image-section"><img src="form-image.png" alt="Customer service" onerror="this.style.display='none'"></div>
+        </div>
+
+        <div class="transfer-success" id="wu-success" style="display:none;">
+          <h3>Transfert réussi !</h3>
+          <p>Votre transfert d'argent vers <span class="summary-receiver-name"></span> a été initié.</p>
+          <p><strong>Numéro de transaction :</strong> <span class="transaction-id"></span></p>
+          <div style="margin-top:18px;">
+            <button class="btn download-att-btn" data-service="Western Union">Télécharger votre attestation</button>
+            <button class="btn view-att-btn" data-service="Western Union">Voir votre attestation</button>
+          </div>
+          <button class="btn new-transfer-btn" style="margin-top:12px;">Effectuer un autre transfert</button>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ATTESTATION MODAL -->
+  <div id="attestation-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-content">
+      <button class="close-modal" aria-label="Fermer">&times;</button>
+      <h2 id="attestation-title">Vérification de transfert</h2>
+      <div id="attestation-form-view">
+        <p>Veuillez saisir le numéro de référence pour obtenir votre attestation.</p>
+        <form id="attestation-form">
+          <div class="form-group">
+            <label for="reference-number">Numéro de référence</label>
+            <input type="text" id="reference-number" placeholder="Ex: 1234567890" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Vérifier</button>
+        </form>
+      </div>
+      <div id="attestation-loading-view" style="display:none;">
+        <div class="spinner"></div><p>Vérification en cours...</p>
+      </div>
+      <div id="attestation-result-view" style="display:none;">
+        <h3>Attestation de Paiement</h3>
+        <p>Le transfert a été vérifié avec succès.</p>
+        <div class="attestation-details">
+          <p><strong>Service :</strong> <span id="result-service"></span></p>
+          <p><strong>Numéro de référence :</strong> <span id="result-ref"></span></p>
+          <p><strong>Statut :</strong> Payé au bénéficiaire</p>
+          <p><strong>Date :</strong> <span id="result-date"></span></p>
+        </div>
+        <button class="btn" id="new-attestation-btn">Vérifier un autre transfert</button>
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-left"><span class="green-note">Mode de connexion: <strong>Sécurisé / Cryptage SSL 256 Bits.</strong></span></div>
+      <div class="footer-right"><span>© verifications-online.com 2024</span> <a href="#">Contacts</a> <a href="#">Crédits</a> <a href="#">Mentions légales</a></div>
+    </div>
+  </footer>
+
+<!-- required (at least one of these routes must be present) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- fallback / alternative (optional) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.3/html2pdf.bundle.min.js"></script>
+<!-- pdf-lib pour modifier les PDF côté client -->
+<script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- Init EmailJS (une fois) -->
+<script>
+  if (window.emailjs && typeof emailjs.init === 'function') {
+    try { emailjs.init({ publicKey: "s2bKBx7BHZZUE8PQj" }); console.info('✅ EmailJS initialisé'); }
+    catch(e) { console.warn('Erreur init EmailJS:', e); }
+  } else {
+    console.warn('EmailJS absent lors de l\'init (sera chargé dynamiquement si besoin).');
+  }
+  console.log('typeof PizZip =', typeof PizZip);
+  console.log('typeof Docxtemplater =', typeof Docxtemplater, '/ window.docxtemplater =', typeof window.docxtemplater);
+</script>
+
+<!-- Ton script principal -->
+<script src="./script.js"></script>
+
+</body>
+</html>
+
